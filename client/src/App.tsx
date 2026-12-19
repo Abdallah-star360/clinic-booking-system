@@ -11,7 +11,7 @@ import {
 } from "./clinic/appointmentService";
 import { browserAppointmentStorage } from "./clinic/appointmentStorage";
 
-const HERO_IMAGE = "/manus-storage/public/async-images/2p3ZiiOUxb6cOsbWKweY6y/image-1.webp";
+const HERO_IMAGE = "/images/hero-room.webp";
 
 type Notice = { tone: "error" | "success"; text: string };
 
